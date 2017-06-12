@@ -15,6 +15,7 @@ for example if the input is 345 it displays 543 as output.
 
 <h5> The following images will show output of reverse program </h5>
 
+![code]( python/Inclassexercise1/document/reverse/revesrecode.png )
 
 ![output]( python/Inclassexercise1/document/reverse/ouputreverse.png )
 
