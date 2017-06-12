@@ -5,8 +5,6 @@ The following image will show the difference in print function in both version.
 
 <h5> Three difference are showed in following image. </h5>
 
-![python-diff]( python/Inclassexercise1/document/python -diff/threediff.png )
-
 
 <h3>second one is reversing of the number </h3>
 
