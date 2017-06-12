@@ -2,6 +2,12 @@ This is basic introductory level python project. In this I have created the thre
 
 The following image will show the difference in print function in both version.
 
+![print-diff]( python/Inclassexercise1/document/python -diff/python3.png )
+<h4> Three difference are showed in following image. </h4>
+
+
+
+
 
 
 
