@@ -19,6 +19,15 @@ for example if the input is 345 it displays 543 as output.
 
 ![output]( python/Inclassexercise1/document/reverse/ouputreverse.png )
 
+<h3>Third program is calculating area and perimeter of circle </h3>
+
+These program read the radius as input from the use and print the area and perimeter of the circle.
+for program need to import the math library 
+
+<h5> The following images will show output of reverse program </h5>
+
+
+
 
 
 
