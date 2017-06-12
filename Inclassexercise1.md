@@ -13,7 +13,8 @@ The following image will show the difference in print function in both version.
 These program read the number as input from the use and print the reverse of that number.
 for example if the input is 345 it displays 543 as output.
 
-<h5> The following images will show output of reverse program </h5>
+<h5> The following image will show output of radius program </h5>
+![area-perimeter]( python/Inclassexercise1/document/radius/outputforraiduscode.png )
 
 ![code]( python/Inclassexercise1/document/reverse/revesrecode.png )
 
