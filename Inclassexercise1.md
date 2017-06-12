@@ -1,11 +1,24 @@
-This is basic introductory level python project. In this I have created the three basic python projects of them first is program which displays three simple difference between the python2 and python three.
+This is basic introductory level python project. In this I have created the three basic python projects of them first is program which displays three simple difference between the python2 and python3.
 
 The following image will show the difference in print function in both version.
 
 ![print-diff]( python/Inclassexercise1/document/python -diff/python3.png )
-<h4> Three difference are showed in following image. </h4>
+<h5> Three difference are showed in following image. </h5>
 
 ![python-diff]( python/Inclassexercise1/document/python -diff/threediff.png )
+
+
+<h3>second one is reversing of the number </h3>
+
+These program read the number as input from the use and print the reverse of that number.
+for example if the input is 345 it displays 543 as output.
+
+<h5> The following images will show output of reverse program </h5>
+
+
+
+
+
 
 
 
