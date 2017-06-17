@@ -1,6 +1,6 @@
 Nested loops:
 Given a text files as the input and given a set of numbers in and they are separated by the comma by using the split function and find average the numbers
-[[]]
+[[https://github.com/naveenanallamotu/python/blob/master/inclassexercise2/documentation/nestedloop.png]]
 character-frequency: 
 Read the strings from the user and calculate frequency the letter in words
 [[]]
