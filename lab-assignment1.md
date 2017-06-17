@@ -9,4 +9,4 @@ by reading length and breadth from the user calculate the perimeter.
 Number guess.
 I have imported the random library and used to generate a random number by the user.
 and created a while loop and ask the user to guess the number by having if else conditions I print it is whether smaller or larger and if it the exact number then prints you have guessed correctly if not the loop will iterate one more time.
-[[]]
+[[https://github.com/naveenanallamotu/python/blob/master/lab-assignmnet1/document/numberguess.png]]
