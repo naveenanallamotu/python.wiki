@@ -8,7 +8,7 @@ longest word in the list:
 Given list of words as input and calculate the length and compare the length and print the longest one
 [[https://github.com/naveenanallamotu/python/blob/master/inclassexercise2/documentation/longestword.png]]
 calculating  the number of alpha and numbers in string by using the isalpha and isnumeric
-[[]]
+[[https://github.com/naveenanallamotu/python/blob/master/inclassexercise2/documentation/numberor%20alpha.png]]
 
 
 
