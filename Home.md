@@ -1,1 +1,4 @@
-Welcome to the python wiki!
+Welcome to the python wiki!<br>
+Inclassexercise1:https://github.com/naveenanallamotu/python/wiki/Inclassexercise1<br>
+Inclassexercise2:https://github.com/naveenanallamotu/python/wiki/Inclassexercise2<br>
+lab-assignment1:https://github.com/naveenanallamotu/python/wiki/lab-assignment1  <br>
