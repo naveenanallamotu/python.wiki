@@ -1,0 +1,6 @@
+[[https://github.com/naveenanallamotu/python/blob/master/lab-assignment5/documentation/2ndgame%20of%20life.png]]
+[[https://github.com/naveenanallamotu/python/blob/master/lab-assignment5/documentation/management_system.png]]
+[[https://github.com/naveenanallamotu/python/blob/master/lab-assignment5/documentation/3-1.png]]
+[[https://github.com/naveenanallamotu/python/blob/master/lab-assignment5/documentation/3-2.png]]
+[[https://github.com/naveenanallamotu/python/blob/master/lab-assignment5/documentation/3-3.png]]
+[[https://github.com/naveenanallamotu/python/blob/master/lab-assignment5/documentation/3-4.png]]
