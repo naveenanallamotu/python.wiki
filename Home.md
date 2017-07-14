@@ -5,3 +5,4 @@ lab-assignment1:https://github.com/naveenanallamotu/python/wiki/lab-assignment1 
 lab-assignmnet2:https://github.com/naveenanallamotu/python/wiki/lab-assignment2   <br>
 lab-assignment3:https://github.com/naveenanallamotu/python/wiki/lab-assignmnet3   <br>
 lab-assignment4:https://github.com/naveenanallamotu/python/wiki/lab-assignment4    <br>
+lab-assignment5:https://github.com/naveenanallamotu/python/wiki/labassignmnet5    <br>
