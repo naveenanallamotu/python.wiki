@@ -6,6 +6,6 @@ In statistics, <b>linear regression</b> is an approach for modeling the relation
 [[https://github.com/naveenanallamotu/python/blob/master/lab-assignmnet6/documentation/linear_regression.png]]
 <b>Logistic regression</b> is a statistical method for analyzing a dataset in which there are one or more independent variables that determine an outcome. The outcome is measured with a dichotomous variable (in which there are only two possible outcomes).Following image is output of my program
 [[https://github.com/naveenanallamotu/python/blob/master/lab-assignmnet6/documentation/logistic.png]]
-
+Shperical regression I have use the default function in the python to execute it
 [[https://github.com/naveenanallamotu/python/blob/master/lab-assignmnet6/documentation/specrical.png]]
 [[https://github.com/naveenanallamotu/python/blob/master/lab-assignmnet6/documentation/sperical1.png]]
