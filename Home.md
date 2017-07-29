@@ -8,3 +8,4 @@ lab-assignment4:https://github.com/naveenanallamotu/python/wiki/lab-assignment4 
 lab-assignment5:https://github.com/naveenanallamotu/python/wiki/labassignmnet5    <br>
 lab-assignmnet6:https://github.com/naveenanallamotu/python/wiki/lab-assignment6   <br>
 lab-assignment7:https://github.com/naveenanallamotu/python/wiki/lab-assignment7   <br>
+inclassexercise8:https://github.com/naveenanallamotu/python/wiki/inclassexercise-8 <br>
